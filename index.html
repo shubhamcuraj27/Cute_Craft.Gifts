@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cute Craft Gifts 🧶</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        🧶 <span>Cute Craft Gifts</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#features">Why Us</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content fade-in">
+      <span class="hero-badge">✨ Handcrafted with Heart</span>
+      <h1 class="hero-heading">Handmade with Love 🧶✨</h1>
+      <p class="hero-sub">Cute crochet creations made just for you</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Shop Now 🛍️</a>
+        <a href="#how-it-works" class="btn btn-outline">How It Works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Handmade</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Designs</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image fade-in-right">
+      <div class="hero-img-wrapper">
+        <div class="hero-img-card">
+          <span class="hero-img-emoji">🧶</span>
+          <p>Crochet Bouquet</p>
+        </div>
+        <div class="hero-img-card card-2">
+          <span class="hero-img-emoji">🐻</span>
+          <p>Amigurumi Bear</p>
+        </div>
+        <div class="hero-img-card card-3">
+          <span class="hero-img-emoji">🌸</span>
+          <p>Flower Hairband</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS SECTION ===== -->
+  <section class="products" id="products">
+    <div class="section-header fade-in">
+      <span class="section-tag">Our Collection</span>
+      <h2>Handpicked Just for You 🌸</h2>
+      <p>Each piece is lovingly crafted by hand — no two are exactly alike!</p>
+    </div>
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card fade-in">
+        <div class="product-img">
+          <span class="product-emoji">💐</span>
+          <span class="product-badge">Bestseller</span>
+        </div>
+        <div class="product-info">
+          <h3>Crochet Bouquet</h3>
+          <p class="product-desc">Everlasting flowers that never wilt 🌸</p>
+          <div class="product-footer">
+            <span class="product-price">₹499</span>
+            <button
+              class="btn-whatsapp"
+              onclick="orderOnWhatsApp('Crochet Bouquet', '₹499')"
+            >
+              <i class="fab fa-whatsapp"></i> Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card fade-in">
+        <div class="product-img product-img--purple">
+          <span class="product-emoji">🐻</span>
+          <span class="product-badge badge-new">New</span>
+        </div>
+        <div class="product-info">
+          <h3>Amigurumi Bear</h3>
+          <p class="product-desc">Cuddly handmade stuffed bear 🤍</p>
+          <div class="product-footer">
+            <span class="product-price">₹699</span>
+            <button
+              class="btn-whatsapp"
+              onclick="orderOnWhatsApp('Amigurumi Bear', '₹699')"
+            >
+              <i class="fab fa-whatsapp"></i> Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card fade-in">
+        <div class="product-img product-img--mint">
+          <span class="product-emoji">🌸</span>
+        </div>
+        <div class="product-info">
+          <h3>Flower Hairband</h3>
+          <p class="product-desc">Soft crochet floral hairband 🌺</p>
+          <div class="product-footer">
+            <span class="product-price">₹299</span>
+            <button
+              class="btn-whatsapp"
+              onclick="orderOnWhatsApp('Flower Hairband', '₹299')"
+            >
+              <i class="fab fa-whatsapp"></i> Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card fade-in">
+        <div class="product-img product-img--peach">
+          <span class="product-emoji">🎀</span>
+        </div>
+        <div class="product-info">
+          <h3>Bow Hair Clip</h3>
+          <p class="product-desc">Trendy crochet bow clip set 🎀</p>
+          <div class="product-footer">
+            <span class="product-price">₹249</span>
+            <button
+              class="btn-whatsapp"
+              onclick="orderOnWhatsApp('Bow Hair Clip', '₹249')"
+            >
+              <i class="fab fa-whatsapp"></i> Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card fade-in">
+        <div class="product-img product-img--lavender">
+          <span class="product-emoji">👜</span>
+          <span class="product-badge badge-hot">Hot 🔥</span>
+        </div>
+        <div class="product-info">
+          <h3>Mini Crochet Bag</h3>
+          <p class="product-desc">Aesthetic mini tote for everyday use 💜</p>
+          <div class="product-footer">
+            <span class="product-price">₹799</span>
+            <button
+              class="btn-whatsapp"
+              onclick="orderOnWhatsApp('Mini Crochet Bag', '₹799')"
+            >
+              <i class="fab fa-whatsapp"></i> Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card fade-in">
+        <div class="product-img product-img--yellow">
+          <span class="product-emoji">🌻</span>
+        </div>
+        <div class="product-info">
+          <h3>Sunflower Keychain</h3>
+          <p class="product-desc">Bright and cheerful handmade keychain ☀️</p>
+          <div class="product-footer">
+            <span class="product-price">₹149</span>
+            <button
+              class="btn-whatsapp"
+              onclick="orderOnWhatsApp('Sunflower Keychain', '₹149')"
+            >
+              <i class="fab fa-whatsapp"></i> Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features" id="features">
+    <div class="section-header fade-in">
+      <span class="section-tag">Why Choose Us</span>
+      <h2>Made with Love, Gifted with Care 💝</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-in">
+        <div class="feature-icon">🤲</div>
+        <h3>100% Handmade</h3>
+        <p>Every product is carefully crafted by hand using premium quality yarn. No machines, just love!</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">🎨</div>
+        <h3>Fully Customizable</h3>
+        <p>Choose your colors, add names, personalize to your heart's content. We love custom orders!</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">🌿</div>
+        <h3>Eco-Friendly</h3>
+        <p>We use natural, sustainable yarn and packaging. Good for you, good for the planet 🌍</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">💌</div>
+        <h3>Gift Packaging</h3>
+        <p>Every order comes beautifully wrapped and ready to gift. Perfect for any occasion!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS SECTION ===== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-header fade-in">
+      <span class="section-tag">The Process</span>
+      <h2>How It Works 🛒</h2>
+      <p>Ordering is as easy as 1-2-3-4!</p>
+    </div>
+    <div class="steps-wrapper">
+      <div class="step fade-in">
+        <div class="step-number">01</div>
+        <div class="step-icon">🛍️</div>
+        <h3>Choose Product</h3>
+        <p>Browse our collection and pick your favourite crochet creation.</p>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step fade-in">
+        <div class="step-number">02</div>
+        <div class="step-icon">💬</div>
+        <h3>Order on WhatsApp</h3>
+        <p>Tap "Order Now" and we'll get your details on WhatsApp instantly.</p>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step fade-in">
+        <div class="step-number">03</div>
+        <div class="step-icon">✅</div>
+        <h3>Confirm &amp; Pay</h3>
+        <p>Confirm your order and pay via UPI or Cash on Delivery.</p>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step fade-in">
+        <div class="step-number">04</div>
+        <div class="step-icon">📦</div>
+        <h3>Delivery</h3>
+        <p>Sit back and wait for your adorable package to arrive 🎉</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">🧶 Cute Craft Gifts</span>
+        <p>Handmade with love, delivered with care. Every stitch tells a story.</p>
+        <div class="footer-socials">
+          <a
+            href="https://instagram.com/cutecraftgifts"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="Instagram"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="https://wa.me/919876543210"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link social-link--wa"
+            aria-label="WhatsApp"
+          >
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#features">Why Us</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p><i class="fab fa-whatsapp"></i> +91 98765 43210</p>
+        <p><i class="fab fa-instagram"></i> @cutecraftgifts</p>
+        <p><i class="fas fa-envelope"></i> hello@cutecraftgifts.in</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Cute Craft Gifts. Made with 💗 &amp; yarn.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
